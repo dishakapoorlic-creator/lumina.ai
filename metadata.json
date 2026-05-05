@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AI",
+  "description": "An expert AI writing platform with a focused, modern canvas. Features real-time suggestions, brand voice training, and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered writing assistance", "Multi-model support"]
+}
